@@ -3,10 +3,10 @@
     <channel>
         <title>Ocelli</title>
         <item>
-            <title>2.6</title>
-            <pubDate>Tue, 24 Nov 2026 08:50:33 +0100</pubDate>
-            <sparkle:version>93</sparkle:version>
-            <sparkle:shortVersionString>2.6</sparkle:shortVersionString>
+            <title>2.6.1</title>
+            <pubDate>Wed, 02 Dec 2026 09:11:20 +0100</pubDate>
+            <sparkle:version>94</sparkle:version>
+            <sparkle:shortVersionString>2.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <!DOCTYPE html>
@@ -31,10 +31,22 @@
 </style>
 </head>
 <body>
-<!-- notes-for: 2.6 -->
+<!-- notes-for: 2.6.1 -->
 <!-- ^ release.sh REFUSES to publish unless this matches MARKETING_VERSION. Bumping the version?
      Rewrite the body below for THIS release's real changes, THEN set the marker to the new version. -->
-<h2>Ocelli 2.6</h2>
+<h2>Ocelli 2.6.1</h2>
+<p class="intro">Agents now see who is speaking, plus many fixes.</p>
+<ul>
+  <li>An agent that follows a meeting while it runs now sees who is speaking. The names are Ocelli&rsquo;s live guess and can still change when the meeting ends.</li>
+  <li>Speaker names from your calendar fit better. &ldquo;Jan&rdquo; is no longer taken for Janina, and a short name like &ldquo;Mike&rdquo; now finds Michael.</li>
+  <li>A short answer like &ldquo;No, no, no.&rdquo; stays in the transcript.</li>
+  <li>With Ollama or another OpenAI-compatible AI, a note whose connection drops midway is no longer saved as finished. You can try again.</li>
+  <li>When you rewrite a note, what you just typed is saved first, and the note stays locked until the new version is in.</li>
+  <li>Dictation no longer types a sentence twice in a long document.</li>
+  <li>Pasting cells from Numbers or Excel during a recording now pastes the text, not a picture.</li>
+  <li>With Reduce Motion on, the buttons on the purchase screen and the record button no longer grow when you point at them.</li>
+</ul>
+<h3>In 2.6</h3>
 <ul>
   <li>Ocelli can now see what is shared on screen in your calls, for everyone. It stays off until you turn it on, and the card after this update shows what it does. During a call you can pause the screenshots. If you take back the Screen Recording permission, Ocelli stops looking right away.</li>
   <li>When you ask an agent about a past meeting, Ocelli now points it to the full transcript and, if there are screenshots, to what was on screen, so it no longer answers from the summary alone.</li>
@@ -101,11 +113,11 @@
 </html>
 
             ]]></description>
-            <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6/Aside-Update.zip" length="751315061" type="application/octet-stream" sparkle:edSignature="eXrKAOhrzo55/pHR8N972lOLQzKHma2/zmPVS5axU41i8th4cwT9ueKBGc88F/kssDt1Hzf/E5bmktbg42T6Dg=="/>
+            <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Aside-Update.zip" length="751359145" type="application/octet-stream" sparkle:edSignature="f1aezk5DpPV2G67CiZ5S8WqUGpQwlEgSca0fISoEIu2DQLI7ad7yyU5c4I292TLUh0Y62xZ24ZwPGWd/2IC+DQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6/Ocelli93-92.delta" sparkle:deltaFrom="92" length="4590194" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B0P1oIGqmZzO5QLZOFUkxJ1JVqwEZi0H8FFiBDECKAdMsMX58frOLSa18plJ7Nonp/aPCf8Av87B3MMkaPy8Cw=="/>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6/Ocelli93-91.delta" sparkle:deltaFrom="91" length="4650742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6qV+c3TUrQmOJzAHBQN8gSFEU6Ay5kMimbE//y1K2dKcKtcYT2hr7czJpiKVotrBFuMTYUa/XCI4M9K7a+MtBg=="/>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6/Ocelli93-90.delta" sparkle:deltaFrom="90" length="5915710" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IIEHJ01doFecAJTxEI0l+xgs+2JpI060toEUPfefh+GjPtQaAEjo7pX1VNf/cU6icKMms8Czr/6/A7yUeHdWAw=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Ocelli94-93.delta" sparkle:deltaFrom="93" length="2637974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yAgfjsWWOEt7p5hdETbnrWANLKTQhq3pq+a7lENlxH1ZUGuMcm2lHLz15YWeNw5IlEEQ3pRlacgd+Rz+KzA6CQ=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Ocelli94-92.delta" sparkle:deltaFrom="92" length="4851646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZbZATjA+LUioiBh75StEj3StSeb9G5iuCeGXgnYrmk2rkGpTxoOng6KtRQNZgkDLluUyn0enjhGtJCjr9f1TAg=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Ocelli94-91.delta" sparkle:deltaFrom="91" length="4914294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/1ebs0QDtX88AK7sTm6dHSEPCOGddvdr/fwG0+4isob56KVqnislU7khC4GtJWRpDq/Id8cYbd9TvynAOE/VAw=="/>
             </sparkle:deltas>
         </item>
     </channel>

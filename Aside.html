@@ -20,10 +20,22 @@
 </style>
 </head>
 <body>
-<!-- notes-for: 2.6 -->
+<!-- notes-for: 2.6.1 -->
 <!-- ^ release.sh REFUSES to publish unless this matches MARKETING_VERSION. Bumping the version?
      Rewrite the body below for THIS release's real changes, THEN set the marker to the new version. -->
-<h2>Ocelli 2.6</h2>
+<h2>Ocelli 2.6.1</h2>
+<p class="intro">Agents now see who is speaking, plus many fixes.</p>
+<ul>
+  <li>An agent that follows a meeting while it runs now sees who is speaking. The names are Ocelli&rsquo;s live guess and can still change when the meeting ends.</li>
+  <li>Speaker names from your calendar fit better. &ldquo;Jan&rdquo; is no longer taken for Janina, and a short name like &ldquo;Mike&rdquo; now finds Michael.</li>
+  <li>A short answer like &ldquo;No, no, no.&rdquo; stays in the transcript.</li>
+  <li>With Ollama or another OpenAI-compatible AI, a note whose connection drops midway is no longer saved as finished. You can try again.</li>
+  <li>When you rewrite a note, what you just typed is saved first, and the note stays locked until the new version is in.</li>
+  <li>Dictation no longer types a sentence twice in a long document.</li>
+  <li>Pasting cells from Numbers or Excel during a recording now pastes the text, not a picture.</li>
+  <li>With Reduce Motion on, the buttons on the purchase screen and the record button no longer grow when you point at them.</li>
+</ul>
+<h3>In 2.6</h3>
 <ul>
   <li>Ocelli can now see what is shared on screen in your calls, for everyone. It stays off until you turn it on, and the card after this update shows what it does. During a call you can pause the screenshots. If you take back the Screen Recording permission, Ocelli stops looking right away.</li>
   <li>When you ask an agent about a past meeting, Ocelli now points it to the full transcript and, if there are screenshots, to what was on screen, so it no longer answers from the summary alone.</li>
