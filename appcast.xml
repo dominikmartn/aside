@@ -3,10 +3,10 @@
     <channel>
         <title>Ocelli</title>
         <item>
-            <title>2.6.1</title>
-            <pubDate>Wed, 02 Dec 2026 09:11:20 +0100</pubDate>
-            <sparkle:version>94</sparkle:version>
-            <sparkle:shortVersionString>2.6.1</sparkle:shortVersionString>
+            <title>2.6.2</title>
+            <pubDate>Sun, 06 Dec 2026 13:18:14 +0100</pubDate>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>2.6.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <!DOCTYPE html>
@@ -31,11 +31,16 @@
 </style>
 </head>
 <body>
-<!-- notes-for: 2.6.1 -->
+<!-- notes-for: 2.6.2 -->
 <!-- ^ release.sh REFUSES to publish unless this matches MARKETING_VERSION. Bumping the version?
      Rewrite the body below for THIS release's real changes, THEN set the marker to the new version. -->
-<h2>Ocelli 2.6.1</h2>
-<p class="intro">Agents now see who is speaking, plus many fixes.</p>
+<h2>Ocelli 2.6.2</h2>
+<p class="intro">A new purchase screen and a fix for screenshots in calls.</p>
+<ul>
+  <li>The purchase screen has a new, calmer layout. It now fits the smallest library window, also with the key field open.</li>
+  <li>In calls where Ocelli sees your screen, the screenshots no longer stop when text recognition is slow to start.</li>
+</ul>
+<h3>In 2.6.1</h3>
 <ul>
   <li>An agent that follows a meeting while it runs now sees who is speaking. The names are Ocelli&rsquo;s live guess and can still change when the meeting ends.</li>
   <li>Speaker names from your calendar fit better. &ldquo;Jan&rdquo; is no longer taken for Janina, and a short name like &ldquo;Mike&rdquo; now finds Michael.</li>
@@ -113,11 +118,11 @@
 </html>
 
             ]]></description>
-            <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Aside-Update.zip" length="751359145" type="application/octet-stream" sparkle:edSignature="f1aezk5DpPV2G67CiZ5S8WqUGpQwlEgSca0fISoEIu2DQLI7ad7yyU5c4I292TLUh0Y62xZ24ZwPGWd/2IC+DQ=="/>
+            <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Aside-Update.zip" length="751360243" type="application/octet-stream" sparkle:edSignature="1BLBUkVj4CK0jKqTX0GcXonqE9B3S/2dknJKgEsBqVmm1ncQTfGCSYb/8Fp/IrtSTl9SxlLpjpmcPLFpNEgeDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Ocelli94-93.delta" sparkle:deltaFrom="93" length="2637974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yAgfjsWWOEt7p5hdETbnrWANLKTQhq3pq+a7lENlxH1ZUGuMcm2lHLz15YWeNw5IlEEQ3pRlacgd+Rz+KzA6CQ=="/>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Ocelli94-92.delta" sparkle:deltaFrom="92" length="4851646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZbZATjA+LUioiBh75StEj3StSeb9G5iuCeGXgnYrmk2rkGpTxoOng6KtRQNZgkDLluUyn0enjhGtJCjr9f1TAg=="/>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.1/Ocelli94-91.delta" sparkle:deltaFrom="91" length="4914294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/1ebs0QDtX88AK7sTm6dHSEPCOGddvdr/fwG0+4isob56KVqnislU7khC4GtJWRpDq/Id8cYbd9TvynAOE/VAw=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Ocelli95-94.delta" sparkle:deltaFrom="94" length="2187354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PIzlf1Ft/oWAkc3fp2ccavcF1rgjD2Ae93nO9X5Bt9YuQqEi0nN/4ZXkhhreeCL1Wk1KlSFNDVIaKuwMPwl0DA=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Ocelli95-93.delta" sparkle:deltaFrom="93" length="2859330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SrCyLe9rvagArlUGNCuuy+ShYuUUVCRrTzUCC+KGq53iYTnDeJLcL/hpFB2TccDUOAk1SGEmTO0ZLw0RlOyHAQ=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Ocelli95-92.delta" sparkle:deltaFrom="92" length="4874050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nku/VaaJ7y84R+64pCOaXbS4INtpSmnlmkkbWPLZpM1C4ZXYVDxUK4SpfG4B7m/XoFZvCM7bltPZE2nlYFHVBQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
