@@ -3,10 +3,10 @@
     <channel>
         <title>Ocelli</title>
         <item>
-            <title>2.6.2</title>
-            <pubDate>Sun, 06 Dec 2026 13:18:14 +0100</pubDate>
-            <sparkle:version>95</sparkle:version>
-            <sparkle:shortVersionString>2.6.2</sparkle:shortVersionString>
+            <title>2.6.3</title>
+            <pubDate>Tue, 08 Dec 2026 11:22:50 +0100</pubDate>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>2.6.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <!DOCTYPE html>
@@ -31,11 +31,16 @@
 </style>
 </head>
 <body>
-<!-- notes-for: 2.6.2 -->
+<!-- notes-for: 2.6.3 -->
 <!-- ^ release.sh REFUSES to publish unless this matches MARKETING_VERSION. Bumping the version?
      Rewrite the body below for THIS release's real changes, THEN set the marker to the new version. -->
-<h2>Ocelli 2.6.2</h2>
-<p class="intro">A new purchase screen and a fix for screenshots in calls.</p>
+<h2>Ocelli 2.6.3</h2>
+<p class="intro">Two microphone fixes.</p>
+<ul>
+  <li>Microphones with two or more channels, such as the Hollyland Lark, no longer drop short bits of audio in meetings and dictation.</li>
+  <li>On a Mac without a built-in microphone, dictation now records from your display&rsquo;s or another wired microphone when AirPods are the input. Music in your AirPods keeps its full sound after a dictation instead of sounding muffled for half a minute.</li>
+</ul>
+<h3>In 2.6.2</h3>
 <ul>
   <li>The purchase screen has a new, calmer layout. It now fits the smallest library window, also with the key field open.</li>
   <li>In calls where Ocelli sees your screen, the screenshots no longer stop when text recognition is slow to start.</li>
@@ -118,11 +123,11 @@
 </html>
 
             ]]></description>
-            <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Aside-Update.zip" length="751360243" type="application/octet-stream" sparkle:edSignature="1BLBUkVj4CK0jKqTX0GcXonqE9B3S/2dknJKgEsBqVmm1ncQTfGCSYb/8Fp/IrtSTl9SxlLpjpmcPLFpNEgeDg=="/>
+            <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.3/Aside-Update.zip" length="751359809" type="application/octet-stream" sparkle:edSignature="6ZWgaX8xrKZMpc4eLCpFcxT3Xp/Vt55ZCu6oXXr6jNrYpln89SNvW7vfUjtYRoVwk9MJRpR6dwrTYCfGbwLuBA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Ocelli95-94.delta" sparkle:deltaFrom="94" length="2187354" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PIzlf1Ft/oWAkc3fp2ccavcF1rgjD2Ae93nO9X5Bt9YuQqEi0nN/4ZXkhhreeCL1Wk1KlSFNDVIaKuwMPwl0DA=="/>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Ocelli95-93.delta" sparkle:deltaFrom="93" length="2859330" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SrCyLe9rvagArlUGNCuuy+ShYuUUVCRrTzUCC+KGq53iYTnDeJLcL/hpFB2TccDUOAk1SGEmTO0ZLw0RlOyHAQ=="/>
-                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.2/Ocelli95-92.delta" sparkle:deltaFrom="92" length="4874050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nku/VaaJ7y84R+64pCOaXbS4INtpSmnlmkkbWPLZpM1C4ZXYVDxUK4SpfG4B7m/XoFZvCM7bltPZE2nlYFHVBQ=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.3/Ocelli96-95.delta" sparkle:deltaFrom="95" length="1659022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PcvdDQaO5yifiJe3ZR1uYuYLmoVfpc1QtUS6nISdhGYSe2N5YBlVFrtblcw3BArX/GPq9ojBXl8HAfhREX+hBA=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.3/Ocelli96-94.delta" sparkle:deltaFrom="94" length="2259950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CQO32DJaKTuA/0uirxOh0ZY2GO083RcpO+4I/hIJUSIzvs+vqE/czFYuIqoFYGCsy1dDwu4wujcOnP34lMtqAg=="/>
+                <enclosure url="https://github.com/dominikmartn/aside/releases/download/v2.6.3/Ocelli96-93.delta" sparkle:deltaFrom="93" length="2873646" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OjYw9qNJ47AbIJVBcvjt3m17lDMjuNc82SIxvF3/lY4HTlP3omBprNOR2rdeFOjP+5OuKa/xHH3+UjtoUEzACg=="/>
             </sparkle:deltas>
         </item>
     </channel>
